@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Sunday 29 November 2026 — The World in One Day</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f7f2e7;font-family:Georgia,'Times New Roman',serif;color:#1a1a1a}
+.page{width:1024px;height:1024px;padding:10px 18px 8px;overflow:hidden}
+.kick{text-align:center;color:#b03a2a;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:11px;letter-spacing:4px}
+h1{text-align:center;font-size:40px;line-height:1.02;letter-spacing:.5px}
+.strip{text-align:center;font-style:italic;font-size:13.5px;border-top:2px solid #1a1a1a;border-bottom:1px solid #1a1a1a;padding:3px 0;margin-top:3px}
+.strip b{color:#b03a2a;font-style:normal}
+.counts{text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:1.5px;margin:4px 0 3px}
+.chips{display:flex;justify-content:center;gap:6px;margin-bottom:4px}
+.chip{font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;border:1.5px solid #1a1a1a;border-radius:11px;padding:2px 9px;background:#fff}
+.chip b{color:#b03a2a}
+.tl{border-top:1px solid #999;border-bottom:1px solid #999;padding:4px 2px;display:flex;gap:0;margin-bottom:4px}
+.tl .h{font-family:Arial,Helvetica,sans-serif;font-size:9px;font-weight:700;letter-spacing:1px;color:#b03a2a;width:118px;flex:none;padding-top:2px}
+.tl .ev{flex:1;font-size:10px;line-height:1.35;border-left:1px solid #ccc;padding:0 6px}
+.tl .ev b{font-family:Arial,Helvetica,sans-serif;font-size:9.5px}
+.nums{display:flex;border:1.5px solid #1a1a1a;margin-bottom:5px}
+.nums .h{flex:none;width:104px;background:#1a1a1a;color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:9.5px;font-weight:700;letter-spacing:1px;padding:6px 8px;line-height:1.3}
+.nums .f{flex:1;text-align:center;padding:4px 2px;border-left:1px solid #bbb}
+.nums .f b{display:block;font-size:19px;color:#b03a2a;line-height:1.05}
+.nums .f span{font-size:8.5px;font-family:Arial,Helvetica,sans-serif;line-height:1.2;display:block}
+.heroes{display:flex;gap:8px;margin-bottom:5px}
+.hero{flex:1;border:1.5px solid #1a1a1a;background:#fff;overflow:hidden}
+.hero .art{height:66px;border-bottom:1px solid #1a1a1a;background:#e8dfc8}
+.hero .art svg{width:100%;height:100%;display:block}
+.hero .bd{padding:4px 7px 5px}
+.cat{font-family:Arial,Helvetica,sans-serif;font-size:8.5px;font-weight:700;letter-spacing:.8px;color:#b03a2a}
+.hero h2{font-size:15.5px;line-height:1.12;margin:2px 0}
+.hero p{font-size:10.5px;line-height:1.3}
+.src{font-family:Arial,Helvetica,sans-serif;font-size:8.5px;color:#555;margin-top:3px}
+.badge{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:8px;font-weight:700;letter-spacing:.5px;border:1px solid #1a1a1a;padding:1px 4px;margin-top:3px}
+.badge.c{background:#1a1a1a;color:#fff}.badge.o{background:#b03a2a;color:#fff;border-color:#b03a2a}
+.num{position:absolute;top:0;left:0;background:#b03a2a;color:#fff;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:11px;padding:2px 6px;z-index:2}
+.hero{position:relative}
+.small{position:relative}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:5px}
+.small{border:1px solid #1a1a1a;background:#fff;display:flex;overflow:hidden;height:90px}
+.small .art{flex:none;width:66px;border-right:1px solid #1a1a1a;background:#e8dfc8}
+.small .art svg{width:100%;height:100%;display:block}
+.small .bd{padding:3px 6px;overflow:hidden}
+.small h2{font-size:11.5px;line-height:1.12;margin:1px 0}
+.small p{font-size:9.5px;line-height:1.28}
+.small .src{font-size:8px;margin-top:2px}
+.small .badge{font-size:7px;margin-top:2px}
+.bot{display:flex;gap:10px;margin-bottom:4px}
+.mapbox{flex:none;width:296px;border:1.5px solid #1a1a1a;background:#fff;padding:5px 7px}
+.mapbox h3{font-family:Arial,Helvetica,sans-serif;font-size:9.5px;letter-spacing:1px;text-align:center}
+.mapbox svg{width:100%;height:106px;display:block}
+.mapbox p{font-size:8.5px;font-style:italic;text-align:center}
+.alsolist{flex:1;border-top:1.5px solid #1a1a1a;padding-top:4px}
+.alsolist h3{font-family:Arial,Helvetica,sans-serif;font-size:10px;letter-spacing:1px;margin-bottom:3px}
+.alsolist .cols{column-count:2;column-gap:16px}
+.alsolist li{list-style:none;font-size:10px;line-height:1.32;margin-bottom:2.5px;break-inside:avoid}
+.alsolist li b{color:#b03a2a}
+.alsolist li i{color:#555;font-size:9px}
+.dc{border:1.5px solid #b03a2a;background:#fbeee9;padding:4px 9px;font-size:10.5px;line-height:1.35;margin-bottom:4px}
+.dc b{font-family:Arial,Helvetica,sans-serif;font-size:9.5px;letter-spacing:1px;color:#b03a2a}
+.foot{border-top:2px solid #1a1a1a;padding-top:4px;font-size:9.5px;line-height:1.4;text-align:center}
+.foot b{font-family:Arial,Helvetica,sans-serif;font-size:8.5px;letter-spacing:.5px}
+</style></head>
+<body><div class="page">
+<div class="kick">ONE DAY OF WORLD NEWS</div>
+<h1>Sunday 29 November 2026</h1>
+<div class="strip">Spain swings right &nbsp;·&nbsp; <b>Pakistan troops to Saudi Arabia</b> &nbsp;·&nbsp; Two tankers hit in Hormuz &nbsp;·&nbsp; 1,246 drones downed over Ukraine</div>
+<div class="counts">37 STORIES &nbsp;·&nbsp; 6 REGIONS &nbsp;·&nbsp; 14 DRAWN &nbsp;·&nbsp; EVERY ONE FROM THIS ONE DAY</div>
+<div class="chips">
+<span class="chip">EUROPE <b>10</b></span><span class="chip">MIDDLE EAST <b>9</b></span><span class="chip">ASIA <b>9</b></span><span class="chip">AMERICAS <b>5</b></span><span class="chip">AFRICA <b>3</b></span><span class="chip">WORLD <b>1</b></span>
+</div>
+<div class="tl"><div class="h">THE DAY IN UTC<br>TIMES APPROX.</div>
+<div class="ev"><b>02:00</b><br>Russia says 1,246 drones downed overnight</div>
+<div class="ev"><b>06:30</b><br>Taiwan local results: DPP gains; nuclear vote passes</div>
+<div class="ev"><b>09:00</b><br>El Niño floods deepen in Ecuador and Peru</div>
+<div class="ev"><b>12:00</b><br>Pakistan troops depart for Saudi Arabia</div>
+<div class="ev"><b>15:00</b><br>Uganda opens mRNA Ebola vaccine trial</div>
+<div class="ev"><b>19:00</b><br>Spain: PP + Vox pass 176; Sánchez concedes</div>
+<div class="ev"><b>21:30</b><br>Binance hack blamed on N. Korea; $6.3bn</div>
+</div>
+<div class="nums"><div class="h">IN<br>NUMBERS</div>
+<div class="f"><b>133</b><span>PP seats in Spain; Vox 52, Socialists 115</span></div>
+<div class="f"><b>1,246</b><span>drones Russia says it downed overnight</span></div>
+<div class="f"><b>$6.3bn</b><span>taken in Binance hack, blamed on N. Korea</span></div>
+<div class="f"><b>60+</b><span>killed in Myanmar airstrikes, incl. a wedding</span></div>
+<div class="f"><b>34</b><span>dead in Ecuador floods since late August</span></div>
+<div class="f"><b>2,000</b><span>migrants reach Crete in a single day</span></div>
+</div>
+<div class="heroes">
+<div class="hero"><span class="num">1</span><div class="art"><svg viewBox="0 0 120 74" preserveAspectRatio="xMidYMid slice"><rect width="120" height="74" fill="#f2d38a"/><rect y="52" width="120" height="22" fill="#8a6d3b"/><rect x="38" y="22" width="44" height="32" fill="#fff" stroke="#1a1a1a" stroke-width="2"/><rect x="38" y="22" width="44" height="9" fill="#b03a2a"/><rect x="52" y="8" width="16" height="14" fill="#fff" stroke="#1a1a1a" stroke-width="2"/><path d="M54 19 L58 13 L62 19" stroke="#1a7a3a" stroke-width="2.5" fill="none"/><rect x="20" y="40" width="10" height="14" fill="#c0392b"/><rect x="90" y="40" width="10" height="14" fill="#2e5aa8"/></svg></div><div class="bd"><div class="cat">SPAIN · POLITICS</div><h2>Spain's right wins majority; Sánchez concedes</h2><p>PP takes 133 seats, Vox 52 — past 176 with allies. Far right set for national government first time since Franco.</p><div class="src">Sources: The Guardian, CBS News</div><span class="badge c">CONFIRMED</span></div></div>
+<div class="hero"><span class="num">2</span><div class="art"><svg viewBox="0 0 120 74" preserveAspectRatio="xMidYMid slice"><rect width="120" height="46" fill="#cfe3ee"/><rect y="46" width="120" height="28" fill="#2e6f8e"/><path d="M18 52 L102 52 L94 64 L28 64 Z" fill="#5a4632"/><rect x="52" y="28" width="16" height="24" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/><rect x="52" y="28" width="16" height="8" fill="#1a7a3a"/><path d="M20 20 L46 30 L20 40 Z" fill="#d8d8d8" stroke="#1a1a1a"/><circle cx="96" cy="16" r="7" fill="#f2d38a"/></svg></div><div class="bd"><div class="cat">SAUDI ARABIA · CONFLICT</div><h2>Pakistan sends troops to Saudi Arabia</h2><p>First deployment under the Saudi-Pakistan-Turkey pact after Houthi strikes on Jeddah port and Saudi gas sites.</p><div class="src">Sources: PBS NewsHour, BBC News</div><span class="badge c">CONFIRMED</span></div></div>
+<div class="hero"><span class="num">3</span><div class="art"><svg viewBox="0 0 120 74" preserveAspectRatio="xMidYMid slice"><rect width="120" height="44" fill="#e8a34c"/><rect y="44" width="120" height="30" fill="#2e5aa8"/><path d="M14 52 L106 52 L98 62 L24 62 Z" fill="#333"/><rect x="30" y="34" width="60" height="18" fill="#b03a2a" stroke="#1a1a1a"/><rect x="58" y="22" width="6" height="14" fill="#333"/><circle cx="96" cy="16" r="6" fill="#1a1a1a"/><path d="M96 10 L96 22 M90 16 L102 16 M92 12 L100 20 M100 12 L92 20" stroke="#1a1a1a" stroke-width="1.5"/><circle cx="22" cy="20" r="5" fill="#1a1a1a"/><path d="M22 15 L22 25 M17 20 L27 20" stroke="#1a1a1a" stroke-width="1.5"/></svg></div><div class="bd"><div class="cat">STRAIT OF HORMUZ · CONFLICT</div><h2>Two tankers hit mines in Hormuz</h2><p>Iran's Guards say two tankers struck mines as the US blockade holds; US rejects Iran's claim it retook seized ships.</p><div class="src">Sources: Middle East Eye, CBS News</div><span class="badge">REPORTED</span></div></div>
+</div>
+<div class="grid">
+<div class="small"><span class="num">4</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="96" fill="#3a4a6b"/><circle cx="33" cy="26" r="14" fill="#f2d38a"/><rect x="26" y="46" width="14" height="4" fill="#1a1a1a"/><rect x="14" y="42" width="10" height="3" fill="#1a1a1a"/><rect x="42" y="42" width="10" height="3" fill="#1a1a1a"/><path d="M10 70 L22 78 L14 86 L26 82 L33 92 L40 82 L52 86 L44 78 L56 70 L42 72 L33 62 L24 72 Z" fill="#e8a34c"/></svg></div><div class="bd"><div class="cat">UKRAINE · WAR</div><h2>1,246 drones downed; strikes kill 10+</h2><p>Russia claims a record overnight shoot-down; strikes hit Zaporizhzhia, Odesa, Kharkiv.</p><div class="src">CBS News, Euronews</div><span class="badge">CLAIM</span></div></div>
+<div class="small"><span class="num">5</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="96" fill="#dfe8ee"/><rect x="8" y="52" width="50" height="30" fill="#fff" stroke="#1a1a1a" stroke-width="2"/><path d="M6 52 L33 34 L60 52 Z" fill="#b03a2a"/><rect x="14" y="58" width="6" height="24" fill="#1a1a1a"/><rect x="30" y="58" width="6" height="24" fill="#1a1a1a"/><rect x="46" y="58" width="6" height="24" fill="#1a1a1a"/></svg></div><div class="bd"><div class="cat">ISRAEL · POLITICS</div><h2>Eisenkot rejects Netanyahu rotation offer</h2><p>Ex-army chief turns down unity deal that would let him serve first; no further talks planned.</p><div class="src">Al Jazeera, The Guardian</div><span class="badge c">CONFIRMED</span></div></div>
+<div class="small"><span class="num">6</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="96" fill="#1a2340"/><circle cx="33" cy="40" r="10" fill="#d8d8d8" stroke="#fff"/><rect x="28" y="30" width="10" height="6" fill="#2e5aa8"/><rect x="10" y="36" width="12" height="4" fill="#b03a2a"/><rect x="44" y="36" width="12" height="4" fill="#b03a2a"/><path d="M8 70 Q33 58 58 70" stroke="#f2d38a" stroke-width="3" fill="none"/><path d="M14 78 Q33 68 52 78" stroke="#f2d38a" stroke-width="2" fill="none"/></svg></div><div class="bd"><div class="cat">UNITED STATES · TECH</div><h2>SpaceX denies Iran used Starlink in attacks</h2><p>Calls Washington Post report 'patently false', demands retraction; says no evidence from Pentagon either.</p><div class="src">Al Jazeera, CNBC</div><span class="badge">REPORTED</span></div></div>
+<div class="small"><span class="num">7</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="96" fill="#e8dfc8"/><circle cx="22" cy="38" r="12" fill="#2e5aa8"/><circle cx="44" cy="38" r="12" fill="#2e5aa8"/><rect x="10" y="50" width="46" height="6" fill="#1a1a1a"/><path d="M33 56 L33 78 M33 62 L22 70 M33 62 L44 70" stroke="#1a7a3a" stroke-width="2.5" fill="none"/></svg></div><div class="bd"><div class="cat">GAZA · CONFLICT</div><h2>Israel approves pilot Gaza stabilisation force</h2><p>Caretaker government backs first deployment of the international force meant to help disarm Hamas.</p><div class="src">France 24, Le Monde</div><span class="badge c">CONFIRMED</span></div></div>
+<div class="small"><span class="num">8</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="60" fill="#e8a34c"/><rect y="60" width="66" height="36" fill="#8a6d3b"/><path d="M8 60 L18 48 L28 60 Z" fill="#b03a2a"/><path d="M36 60 L48 46 L60 60 Z" fill="#5a4632"/><circle cx="50" cy="18" r="9" fill="#777"/><circle cx="58" cy="12" r="6" fill="#999"/></svg></div><div class="bd"><div class="cat">MYANMAR · CONFLICT</div><h2>Airstrikes kill 60+, including at a wedding</h2><p>Military jets hit a wedding venue, a market, a school and homes across Shan, Rakhine and Magway.</p><div class="src">Al Jazeera, The Guardian</div><span class="badge">REPORTED</span></div></div>
+<div class="small"><span class="num">9</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="96" fill="#dfe8ee"/><rect x="16" y="48" width="34" height="30" fill="#fff" stroke="#1a1a1a" stroke-width="2"/><rect x="16" y="48" width="34" height="7" fill="#2e5aa8"/><circle cx="33" cy="32" r="12" fill="none" stroke="#b03a2a" stroke-width="2"/><circle cx="33" cy="32" r="4" fill="#b03a2a"/><ellipse cx="33" cy="32" rx="16" ry="6" fill="none" stroke="#1a1a1a"/></svg></div><div class="bd"><div class="cat">TAIWAN · POLITICS</div><h2>DPP gains in local vote; nuclear ban ends</h2><p>Ruling party nearly doubles areas held; KMT keeps Taipei; referendum ends nuclear-free policy.</p><div class="src">The Guardian, BBC News</div><span class="badge c">CONFIRMED</span></div></div>
+<div class="small"><span class="num">10</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="40" fill="#9db8c8"/><path d="M0 44 Q16 36 33 44 T66 44 L66 96 L0 96 Z" fill="#2e5aa8"/><path d="M0 56 Q16 48 33 56 T66 56 L66 96 L0 96 Z" fill="#1a4a7a"/><path d="M22 40 L33 28 L44 40 Z" fill="#b03a2a"/><rect x="26" y="40" width="14" height="10" fill="#5a4632"/></svg></div><div class="bd"><div class="cat">ECUADOR · CLIMATE</div><h2>El Niño floods hit Peru and Ecuador</h2><p>Rivers overflow across the north; 34 dead in Ecuador since late August; hundreds leave homes.</p><div class="src">The Guardian, Euronews</div><span class="badge c">CONFIRMED</span></div></div>
+<div class="small"><span class="num">11</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="96" fill="#1a1a1a"/><circle cx="33" cy="42" r="20" fill="#f2c14e" stroke="#b8860b" stroke-width="2"/><text x="33" y="50" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#7a5c00">B</text><path d="M14 62 L26 76 L20 84 L32 78 L44 84 L38 74" stroke="#b03a2a" stroke-width="2.5" fill="none"/></svg></div><div class="bd"><div class="cat">CRYPTO · CYBERCRIME</div><h2>Binance hack: $6.3bn, blamed on N. Korea</h2><p>Exchange drained in minutes; World Liberty token falls over 50% as prices shake.</p><div class="src">Yonhap, CNBC</div><span class="badge">REPORTED</span></div></div>
+<div class="small"><span class="num">12</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="96" fill="#e8f2e8"/><rect x="28" y="14" width="10" height="52" fill="#d8d8d8" stroke="#1a1a1a"/><path d="M33 14 L33 6 M28 20 L38 20" stroke="#1a1a1a" stroke-width="2"/><path d="M28 66 L38 66 L33 82 Z" fill="#b03a2a"/><rect x="46" y="48" width="12" height="22" fill="#2e5aa8"/><path d="M52 48 L52 40" stroke="#1a1a1a" stroke-width="2"/></svg></div><div class="bd"><div class="cat">UGANDA · HEALTH</div><h2>Uganda starts first African mRNA Ebola vaccine trial</h2><p>Trial targets the Bundibugyo strain — a first for the continent.</p><div class="src">Al Jazeera</div><span class="badge o">OFFICIAL</span></div></div>
+<div class="small"><span class="num">13</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="96" fill="#e8dfc8"/><rect x="10" y="44" width="46" height="34" fill="#fff" stroke="#1a1a1a" stroke-width="2"/><path d="M8 44 L33 28 L58 44 Z" fill="#b03a2a"/><rect x="28" y="60" width="10" height="18" fill="#1a1a1a"/><path d="M46 22 L54 28 L50 34 L58 32 L52 40 L60 44 L50 44 L54 52 L46 46 L48 38 Z" fill="#e8a34c"/></svg></div><div class="bd"><div class="cat">AFGHANISTAN · DISASTER</div><h2>School blast kills 10 students, wounds 110</h2><p>Explosion outside a school in Kunar; official blames explosives stored at a nearby mining depot.</p><div class="src">The Guardian, AP</div><span class="badge c">CONFIRMED</span></div></div>
+<div class="small"><span class="num">14</span><div class="art"><svg viewBox="0 0 66 96" preserveAspectRatio="xMidYMid slice"><rect width="66" height="96" fill="#dfe8ee"/><path d="M8 44 L33 26 L58 44 Z" fill="#5a4632"/><rect x="12" y="46" width="42" height="8" fill="#8a6d3b"/><rect x="16" y="56" width="6" height="22" fill="#1a1a1a"/><rect x="30" y="56" width="6" height="22" fill="#1a1a1a"/><rect x="44" y="56" width="6" height="22" fill="#1a1a1a"/><rect x="12" y="78" width="42" height="6" fill="#8a6d3b"/><text x="33" y="40" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#fff">$</text></svg></div><div class="bd"><div class="cat">UNITED STATES · ECONOMY</div><h2>US bank seized: $5.9bn, biggest since 2024</h2><p>Regulators shut United Fidelity Bank of Indiana, citing unsafe condition; deposits insured.</p><div class="src">The Guardian, CNN</div><span class="badge c">CONFIRMED</span></div></div>
+</div>
+<div class="bot">
+<div class="mapbox"><h3>WHERE IT HAPPENED · PINS 1–14</h3>
+<svg viewBox="0 0 280 118"><rect width="280" height="118" fill="#dcebf2"/>
+<ellipse cx="52" cy="34" rx="34" ry="20" fill="#c9b98a"/><ellipse cx="132" cy="30" rx="26" ry="16" fill="#c9b98a"/><ellipse cx="196" cy="36" rx="40" ry="20" fill="#c9b98a"/><ellipse cx="240" cy="66" rx="18" ry="14" fill="#c9b98a"/><ellipse cx="60" cy="72" rx="22" ry="14" fill="#c9b98a"/><ellipse cx="128" cy="66" rx="12" ry="16" fill="#c9b98a"/><ellipse cx="160" cy="88" rx="16" ry="10" fill="#c9b98a"/>
+<g font-family="Arial" font-size="8" font-weight="bold" text-anchor="middle"><circle cx="130" cy="34" r="6" fill="#b03a2a"/><text x="130" y="37" fill="#fff">1</text><circle cx="168" cy="40" r="6" fill="#b03a2a"/><text x="168" y="43" fill="#fff">2</text><circle cx="184" cy="30" r="6" fill="#b03a2a"/><text x="184" y="33" fill="#fff">3</text><circle cx="146" cy="24" r="6" fill="#b03a2a"/><text x="146" y="27" fill="#fff">4</text><circle cx="160" cy="50" r="6" fill="#b03a2a"/><text x="160" y="53" fill="#fff">5</text><circle cx="38" cy="30" r="6" fill="#b03a2a"/><text x="38" y="33" fill="#fff">6</text><circle cx="176" cy="62" r="6" fill="#b03a2a"/><text x="176" y="65" fill="#fff">7</text><circle cx="212" cy="48" r="6" fill="#b03a2a"/><text x="212" y="51" fill="#fff">8</text><circle cx="234" cy="40" r="6" fill="#b03a2a"/><text x="234" y="43" fill="#fff">9</text><circle cx="48" cy="70" r="6" fill="#b03a2a"/><text x="48" y="73" fill="#fff">10</text><circle cx="240" cy="28" r="6" fill="#b03a2a"/><text x="240" y="31" fill="#fff">11</text><circle cx="136" cy="68" r="6" fill="#b03a2a"/><text x="136" y="71" fill="#fff">12</text><circle cx="196" cy="34" r="6" fill="#b03a2a"/><text x="196" y="37" fill="#fff">13</text><circle cx="52" cy="24" r="6" fill="#b03a2a"/><text x="52" y="27" fill="#fff">14</text></g>
+</svg><p>Simplified map — pins numbered to match the cards above.</p></div>
+<div class="alsolist"><h3>ALSO ON SUNDAY 29 NOVEMBER</h3><div class="cols">
+<li><b>15.</b> Settlers attack Palestinians; first death penalty sought under new law <i>— SCMP</i></li>
+<li><b>16.</b> UK welfare dept takes systems offline after cyberattack <i>— Fox News</i></li>
+<li><b>17.</b> Nvidia Blackwell chips found at Chinese site tied to Alice Huang <i>— Straits Times</i></li>
+<li><b>18.</b> OPEC+ set to hold oil output steady <i>— The National</i></li>
+<li><b>19.</b> Qatar LNG recovery falls short as winter gas demand rises <i>— BBC</i></li>
+<li><b>20.</b> S&amp;P cuts France's credit outlook to negative <i>— France 24</i></li>
+<li><b>21.</b> Measles deaths hit historic low, WHO says <i>— Africanews</i></li>
+<li><b>22.</b> Newborn survives Ebola in DR Congo <i>— Sky News</i></li>
+<li><b>23.</b> European ministers to vote on €10bn human spaceflight plan <i>— Guardian</i></li>
+<li><b>24.</b> Two dead in Bangladesh clashes ahead of Hasina's return <i>— The Hindu</i></li>
+<li><b>25.</b> Drone attacks kill 14 civilians in Sudan's West Kordofan <i>— The Hindu</i></li>
+<li><b>26.</b> Crete hit by migrant influx; 2,000 arrive in a day <i>— BBC</i></li>
+<li><b>27.</b> China: reunification 'cannot be stopped' after Taiwan vote <i>— Al Jazeera</i></li>
+<li><b>28.</b> Tens of thousands rally in Tbilisi for EU path <i>— Tagesschau</i></li>
+<li><b>29.</b> Iran's rial hits record 3m per dollar <i>— BBC Persian</i></li>
+<li><b>30.</b> Pakistan's second astronaut returns from Chinese mission <i>— BBC Urdu</i></li>
+<li><b>31.</b> Swiss vote to ease arms exports, ban loud fireworks <i>— BBC</i></li>
+<li><b>32.</b> Eleven coal miners abducted and killed in Balochistan <i>— Al Jazeera</i></li>
+<li><b>33.</b> Palmeiras win Copa Libertadores 1–0 <i>— FIFA</i></li>
+<li><b>34.</b> Antonelli wins Qatar Grand Prix <i>— CBC</i></li>
+<li><b>35.</b> Italy win Davis Cup for fourth straight year <i>— Sky Sports</i></li>
+<li><b>36.</b> France win first rugby Nations Championship <i>— RFI</i></li>
+<li><b>37.</b> OpenAI countersues Apple over trade secrets <i>— BBC</i></li>
+</div></div>
+</div>
+<div class="dc"><b>DATE CHECK · LEFT OUT AS OTHER DAYS' NEWS:</b> Los Angeles M5.0 quake — Sat 28 Nov · MSF staff killed in Gaza strike — Fri 27 Nov · Duterte ICC trial opens — Mon 30 Nov · Macy's Thanksgiving Parade, 100th year — Thu 26 Nov · US disabled ship breaching Iran blockade — reported 27 Nov · Zelenskyy warning on grid attacks — 26 Nov.</div>
+<div class="foot">Every story happened or was first reported on <b>Sunday 29 November 2026</b> (any time zone) · Sources named on each item · Original drawings, no photos.<br><b>CONFIRMED</b> 2+ outlets &nbsp;·&nbsp; <b>OFFICIAL</b> on the record &nbsp;·&nbsp; <b>REPORTED</b> outlets report, not yet official &nbsp;·&nbsp; <b>CLAIM</b> one side's account &nbsp;·&nbsp; <b>ONGOING</b> still unfolding</div>
+</div></body></html>
